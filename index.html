@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nosso Espaço</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <select id="langSelector">
+            <option value="pt">Português</option>
+            <option value="en">English</option>
+            <option value="vi">Tiếng Việt</option>
+        </select>
+
+        <h1 data-i18n="title">Nosso Tempo Juntos</h1>
+        <div id="counter">Carregando...</div>
+        
+        <h2 data-i18n="next_event">Próximo Compromisso</h2>
+        <div class="countdown-grid">
+            <div class="countdown-card">
+                <h4 data-i18n="my_next_title">Meu próximo compromisso</h4>
+                <div id="myNextEvent" class="countdown-event">Carregando...</div>
+                <div id="myCountdown" class="countdown-timer">--</div>
+            </div>
+            <div class="countdown-card">
+                <h4 data-i18n="her_next_title">Próximo compromisso dela</h4>
+                <div id="herNextEvent" class="countdown-event">Carregando...</div>
+                <div id="herCountdown" class="countdown-timer">--</div>
+            </div>
+        </div>
+
+        <section class="game-box">
+            <h3 data-i18n="game_title">Jogo dos apelidos</h3>
+            <p id="gameHint" class="game-hint">Clique em JOGAR para começar.</p>
+            <div class="game-controls">
+                <button id="playGameBtn" class="game-btn" data-i18n="play_game">JOGAR</button>
+                <input id="nicknameGuess" type="text" placeholder="Digite o apelido" data-i18n-placeholder="placeholder_nickname" />
+                <button id="checkGuessBtn" class="game-btn secondary" data-i18n="confirm">Confirmar</button>
+            </div>
+            <div id="gameStatus" class="game-status"></div>
+            <div class="game-score"><span data-i18n="score_label">Pontuação</span>: <span id="scoreValue">0</span></div>
+            <div id="gameOwner" class="game-owner"></div>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,130 @@
+body {
+    background-color: #fce4ec;
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: white;
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: center;
+    width: 90%;
+    max-width: 500px;
+}
+
+h1, h2 { color: #d81b60; }
+
+#counter { 
+    background: #f8bbd0;
+    padding: 15px;
+    border-radius: 15px;
+    color: #880e4f;
+    font-weight: bold;
+    font-size: 1.2rem;
+    font-family: 'Courier New', monospace;
+    margin: 20px 0;
+}
+
+.countdown-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.8rem;
+    margin: 0.8rem 0 1rem;
+}
+
+.countdown-card {
+    background: #fff5f8;
+    border: 1px solid #f8bbd0;
+    border-radius: 15px;
+    padding: 0.8rem;
+}
+
+.countdown-card h4 {
+    margin: 0 0 0.4rem;
+    color: #d81b60;
+    font-size: 0.95rem;
+}
+
+.countdown-event {
+    color: #880e4f;
+    font-weight: bold;
+    font-size: 0.95rem;
+}
+
+.countdown-timer {
+    margin-top: 0.4rem;
+    color: #c2185b;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+.game-box {
+    margin-top: 1.2rem;
+    padding: 1rem;
+    border: 1px solid #f8bbd0;
+    border-radius: 15px;
+    background: #fff5f8;
+}
+
+.game-box h3 {
+    margin: 0 0 0.5rem;
+    color: #d81b60;
+}
+
+.game-hint {
+    color: #880e4f;
+    font-size: 0.95rem;
+    margin: 0 0 0.8rem;
+}
+
+.game-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.game-controls input,
+.game-btn {
+    padding: 0.6rem;
+    border-radius: 10px;
+    border: 1px solid #f48fb1;
+    font-size: 0.95rem;
+}
+
+.game-btn {
+    background: #d81b60;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.game-btn.secondary {
+    background: #ec407a;
+}
+
+.game-status {
+    margin-top: 0.8rem;
+    min-height: 1.3rem;
+    color: #c2185b;
+    font-weight: bold;
+}
+
+.game-score {
+    margin-top: 0.6rem;
+    color: #880e4f;
+    font-weight: bold;
+}
+
+.game-owner {
+    margin-top: 0.4rem;
+    color: #6a1b4d;
+    font-size: 0.95rem;
+}
+
+#langSelector { margin-bottom: 20px; padding: 5px; border-radius: 5px; border: 1px solid #d81b60; }
